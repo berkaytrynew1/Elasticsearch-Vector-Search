@@ -1,0 +1,19 @@
+[project]
+name = "vector-search-hw-berkay"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Berkay", email = "berkaymutlu78@hotmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.1.2",
+]
+
+[project.scripts]
+vector-search-hw-berkay = "vector_search_hw_berkay:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
