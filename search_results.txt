@@ -1,0 +1,111 @@
+================================================================================
+Query: moisturizing face cream
+================================================================================
+
+Rank: 1
+Cosine Similarity: 0.6831
+Product Title: Progressive Labs - MSM Rejuvenator Anti-Aging Skin Crm 6 oz
+Review Title: nice moisturizer
+Review Text: this is a nice moisturizer for the face.. I use it along with another product
+Rating: 4.0
+Category: All Beauty
+
+Rank: 2
+Cosine Similarity: 0.6560
+Product Title: Retinol Face Moisturizer Cream Natural Facial moisturizing Cream 1.76 OZ with Ortho-Hydroxybenzoic Acid,VE for Hydrating,Repairing
+Review Title: Too thick to use as a day moisturizer
+Review Text: As a recent college graduate I've been noticing the fine lines on my forehead and eye area from late nights of studying/weekends. My skin has been getting drier as well.  I wanted to find something to smoothen out my skin, moisturize, and serve as a preventative measure for signs of aging. The lotion is very thick.<br /><br />Pros:<br />-when applied at night, you wake up with radiant-looking skin. Best to use after exfoliating too<br />-great body lotion for dry skin, morning and night. Although avoid sun exposure if using during the day due to vitamin C concentration<br /><br />Cons:<br />-too thick and shiny to use on the face during the day<br />-feels heavy<br />-smells like grandma's face cream
+Rating: 3.0
+Category: All Beauty
+
+Rank: 3
+Cosine Similarity: 0.6122
+Product Title: Pure Facial Scrub for Sensitive Skin Natural Microdermabrasion Scrubber Exfoliator for Men & Women Perfect for Oily Dry Acne & Combination Skin Luxury Cream with Vitamin Rich Apricot Jojoba and Almond
+Review Title: Love this face scrub!!
+Review Text: My face feels great after using this product! The scrub is so great that my pores feel so deeply cleaned out! It feels like it's taking weeks of dirt away!
+Rating: 5.0
+Category: All Beauty
+
+================================================================================
+Query: long lasting lipstick
+================================================================================
+
+Rank: 1
+Cosine Similarity: 0.5898
+Product Title: Nicole Miller Luxe Lip Collection - Set of Five Lipsticks, Smooth Highly Pigmented Lip Shades (Matte and Shimmer Shades)
+Review Title: Cheap knockoff.
+Review Text: This is basically just a cheap "made in China" knockoff. Not worth the purchase price.
+Rating: 1.0
+Category: All Beauty
+
+Rank: 2
+Cosine Similarity: 0.5767
+Product Title: Ownest 2 Packs Lip Plumper Gloss Kit, Ginger Mint Lip Serum Plumping Lip Balm Lipstick Treatment, Enhancer for Fuller & Hydrated Lips, Makeup Moisturizes Night Lip Plumper(Light)
+Review Title: Bad product
+Review Text: One of the lipglosses was leaking but doesn’t really matter because the product didn’t do anything. I’ve tried all different brands and this one by far was the least effect on my lips then I’ve experienced in the past.
+Rating: 1.0
+Category: All Beauty
+
+Rank: 3
+Cosine Similarity: 0.5660
+Product Title: YURICA Tattoo Pen 10g, Eyebrow Semi Permanent Makeup, Long Lasting & Peel-Off (Dark Brown)
+Review Title: not good
+Review Text: it last only one day but the minus is they eyebrow  is yellow after all , not good
+Rating: 2.0
+Category: All Beauty
+
+================================================================================
+Query: anti-aging serum
+================================================================================
+
+Rank: 1
+Cosine Similarity: 0.5378
+Product Title: Progressive Labs - MSM Rejuvenator Anti-Aging Skin Crm 6 oz
+Review Title: nice moisturizer
+Review Text: this is a nice moisturizer for the face.. I use it along with another product
+Rating: 4.0
+Category: All Beauty
+
+Rank: 2
+Cosine Similarity: 0.4913
+Product Title: Everyday Beauty Strawberry Exfoliator, Nourishing, Hydrating, and Rich Antioxidant Exfoliating Scrub with Ginseng, Strawberry Seeds, and Black Currant for Dry Dehydrated, and Aging Skin, 1.7 oz. Jar
+Review Title: A Reasonably Priced Product That Works Very Well
+Review Text: This is a very reasonably priced exfoliator that does a great job of exfoliating and cleansing as well as hydrating and smoothing.  Its packed with antioxidants that are excellent for good skin health.  The instructions says to use 2-4 times a week. I use it twice a week and follow with a good facial moisturizer. I can't say that I experienced a change in my aging skin but I also haven't been using it very long. There is a nice scent that is pretty much gone once the product has been rinsed off.<br /><br />I  have dry, sensitive skin and have no issues using this.
+Rating: 5.0
+Category: All Beauty
+
+Rank: 3
+Cosine Similarity: 0.4655
+Product Title: e.l.f. Skin Antioxidant Booster Drops, Lightweight Drops For Added Antioxidants, Infused With Vitamin C, Vitamin E & Snow Mushroom Extract
+Review Title: Like silk
+Review Text: This is the best serum I’ve ever bought. It makes my face feel like velvet. After a long day of makeup, it’s like an instant calming solution for my skin and I usually have sensitive skin. I’m definitely ordering again after mine runs out.
+Rating: 5.0
+Category: All Beauty
+
+================================================================================
+Query: gentle shampoo for sensitive scalp
+================================================================================
+
+Rank: 1
+Cosine Similarity: 0.5419
+Product Title: Shampoo/Conditioner Flavor Set
+Review Title: Only beard shampoo/conditioner I use
+Review Text: Works and smells great
+Rating: 5.0
+Category: All Beauty
+
+Rank: 2
+Cosine Similarity: 0.5288
+Product Title: 1790 Best Daily Natural Nourishing Botanical Shampoo - Moisturizing, Volumizing, Sulfate Free Shampoo For All Hair Types -Women, Men - Heal Dry, Damaged, Dandruff - Colored - Anti Aging Hair Care
+Review Title: Horrible smell too
+Review Text: Do not buy not worth it! Does not work & it is extremely small. Horrible smell too.
+Rating: 1.0
+Category: All Beauty
+
+Rank: 3
+Cosine Similarity: 0.5059
+Product Title: John Frieda Brilliant Brunette Multi-Tone Revealing Color Protecting Duo Set Shampoo and Conditioner, 8.45 Ounce, 1 Each
+Review Title: Great brand and leaves hair feeling soft not stickey
+Review Text: Great brand and leaves hair feeling soft not stickey. Holds hair color longer. Containers are toiletry bag & gym bag friendly!
+Rating: 5.0
+Category: All Beauty
